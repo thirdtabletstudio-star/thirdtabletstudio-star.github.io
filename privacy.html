@@ -25,6 +25,7 @@
   th, td { text-align:left; vertical-align:top; padding:10px 8px; border-bottom:1px solid var(--line); }
   th { color:var(--sub); font-weight:600; }
   a { color:var(--acc); }
+  @media (max-width:560px) { table, tbody, tr { display:block; } th { display:none; } tr { border-bottom:1px solid var(--line); padding:10px 0; } td { display:block; border:0; padding:3px 0; } td:first-child { color:var(--acc); } td:last-child { color:var(--sub); font-size:14px; } }
   .muted { color:var(--sub); font-size:14px; }
   [data-lang] { display:none; }
   [data-lang].show { display:block; }
@@ -41,17 +42,18 @@
 <!-- ============================================================ ESPAÑOL -->
 <section data-lang="es" lang="es">
 <h1>Política de privacidad</h1>
-<div class="date">Última actualización: 19 de diciembre de 2026</div>
+<div class="date">Última actualización: 22 de diciembre de 2026</div>
 
-<p>Esta política explica qué datos se usan cuando juegas a los juegos para móvil de <strong>Third Tablet Studio</strong> (<em>Moonlet: Space Jump / Lunita: Salto Espacial</em>, <em>ELEVATOR! / ASCENSOR!</em>, <em>Don't Go Back</em> y <em>Friki Trivia</em>, en adelante, «los juegos»), para qué se usan y qué opciones tienes. Nuestros juegos no te piden crear una cuenta, ni tu email, ni tu nombre real.</p>
+<p>Esta política explica qué datos se usan cuando juegas a los juegos para móvil de <strong>Third Tablet Studio</strong> (<em>Moonlet: Space Jump / Lunita: Salto Espacial</em>, <em>ELEVATOR! / ASCENSOR!</em>, <em>Don't Go Back</em> y <em>Friki Trivia / Geek Trivia</em>, en adelante, «los juegos»), para qué se usan y qué opciones tienes. Nuestros juegos nunca te piden tu email ni tu nombre real, y se puede jugar sin crear ninguna cuenta.</p>
 
 <div class="card">
 <strong>En resumen</strong>
 <ul>
-  <li>Tu progreso y tus ajustes se guardan <strong>solo en tu móvil</strong>.</li>
+  <li>Tu progreso y tus ajustes se guardan <strong>en tu móvil</strong>.</li>
   <li>En los juegos con <strong>rankings online</strong> (como Moonlet) se usa un identificador anónimo, el nombre de jugador que tú elijas y tus puntuaciones.</li>
   <li>Los juegos muestran <strong>anuncios de Google AdMob</strong>. Al abrir el juego por primera vez (en la Unión Europea, el Reino Unido y otras regiones que lo exigen) se te pregunta si aceptas anuncios personalizados, y puedes cambiar tu decisión cuando quieras.</li>
   <li>En los juegos compatibles con <strong>Google Play Juegos</strong> (como Friki Trivia), si inicias sesión, el juego puede mostrar tu nombre y tu foto de Google Play Juegos y enviar tus puntuaciones a sus marcadores. Es opcional.</li>
+  <li>En <strong>Friki Trivia / Geek Trivia</strong>, al iniciar sesión se crea además un <strong>perfil online</strong> en nuestro servidor para los duelos contra otros jugadores. Puedes borrarlo cuando quieras desde los ajustes del juego.</li>
   <li>Las compras dentro de los juegos (como «Sin anuncios» o los packs de monedas y gemas) las gestiona <strong>Google Play</strong>: nosotros nunca vemos tus datos de pago.</li>
   <li>No vendemos tus datos.</li>
 </ul>
@@ -63,11 +65,13 @@
 <h2>2. Qué datos se usan y para qué</h2>
 <table>
   <tr><th>Datos</th><th>Para qué</th><th>Quién los trata</th></tr>
-  <tr><td>Progreso, récords, estadísticas y ajustes (sonido, idioma…)</td><td>Que el juego recuerde tu partida y tus preferencias. Se guardan solo en tu dispositivo.</td><td>Nadie más: no salen del móvil.</td></tr>
+  <tr><td>Progreso, récords, estadísticas y ajustes (sonido, idioma…)</td><td>Que el juego recuerde tu partida y tus preferencias. Se guardan en tu dispositivo.</td><td>Nadie más: no salen del móvil, salvo lo que se indica abajo para los rankings y los duelos.</td></tr>
   <tr><td>Identificador de jugador anónimo, nombre de jugador (elegido por ti o generado al azar), puntuaciones y nivel alcanzado</td><td>Rankings online de cada mundo (solo en los juegos que los tienen, como Moonlet; ELEVATOR! / ASCENSOR! y Don't Go Back no tienen rankings online). Tu nombre y tu puntuación son visibles para otros jugadores.</td><td>Unity Gaming Services (Unity Technologies), por encargo nuestro.</td></tr>
   <tr><td>Identificador de publicidad del dispositivo, dirección IP, información técnica del dispositivo y del uso de los anuncios</td><td>Mostrar anuncios, medir su rendimiento y prevenir el fraude. Si das tu consentimiento, también anuncios personalizados.</td><td>Google AdMob (Google).</td></tr>
   <tr><td>Tu perfil de Google Play Juegos (ID de jugador, nombre y foto) y tus puntuaciones</td><td>Solo si inicias sesión en Google Play Juegos (juegos compatibles, como Friki Trivia): mostrar tu nombre y tu foto en tu perfil del juego y publicar tus mejores puntuaciones en los marcadores, que otros jugadores pueden ver.</td><td>Google Play Juegos (Google).</td></tr>
-  <tr><td>Datos de las compras dentro de los juegos («Sin anuncios», packs de monedas o gemas…)</td><td>Procesar la compra, entregar lo comprado y poder restaurarla.</td><td>Google Play. Nosotros solo recibimos la confirmación de que la compra existe.</td></tr>
+  <tr><td><strong>Friki Trivia / Geek Trivia:</strong> perfil online (ID de jugador de Google Play Juegos, nombre, dirección web de tu foto, nivel, adornos, trofeos, código de amigo, idioma y última conexión), tus duelos (preguntas, respuestas, tiempos y resultado) y tu lista de amigos del juego</td><td>Solo si inicias sesión en Google Play Juegos: jugar duelos contra otros jugadores, calcular ligas y resultados, y evitar trampas.</td><td>Nuestro servidor, alojado en Firebase y Google Cloud (Google), por encargo nuestro.</td></tr>
+  <tr><td><strong>Friki Trivia / Geek Trivia:</strong> identificador de instalación y token de notificaciones, con datos técnicos básicos del dispositivo (modelo y versión de Android)</td><td>Enviarte avisos de tus duelos (retos y resultados). Puedes desactivarlos.</td><td>Firebase Cloud Messaging (Google), por encargo nuestro.</td></tr>
+  <tr><td>Datos de las compras dentro de los juegos («Sin anuncios», packs de monedas o gemas…)</td><td>Procesar la compra, entregar lo comprado y poder restaurarla.</td><td>Google Play, que cobra y nos confirma la compra. En los juegos que usan el sistema de compras de Unity (como Friki Trivia), Unity Technologies recibe también los datos de la transacción (producto, precio e identificador), identificadores de la instalación, datos técnicos del dispositivo y el país aproximado. Nadie nos envía tus datos de pago.</td></tr>
 </table>
 <p class="muted">Los juegos no acceden a tu ubicación precisa, contactos, fotos, micrófono ni cámara.</p>
 
@@ -76,26 +80,30 @@
 <p>Puedes cambiar tu decisión en cualquier momento desde <strong>Ajustes → Privacidad</strong> (o <strong>Privacidad de anuncios</strong>, según el juego). También puedes restablecer o eliminar el identificador de publicidad en los ajustes de Google de tu móvil.</p>
 <p>Más información sobre cómo usa Google los datos: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a> y <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a>.</p>
 
-<h2>4. Rankings online y Google Play Juegos</h2>
-<p>Esta sección solo se aplica a los juegos con rankings online, como Moonlet. Al abrir el juego con conexión se crea automáticamente un jugador anónimo en Unity Gaming Services (sin email ni contraseña). Si llegas a una puntuación, se envía al ranking junto con tu nombre de jugador y el nivel alcanzado. Puedes cambiar tu nombre en cualquier momento desde el juego. Por favor, no uses tu nombre real ni datos personales como nombre de jugador.</p>
-<p>En los juegos compatibles con <strong>Google Play Juegos</strong> (como Friki Trivia), el inicio de sesión lo gestiona Google con tu cuenta de Google Play Juegos. Si has iniciado sesión, tus mejores puntuaciones se publican en los marcadores de Google Play Juegos con tu nombre y tu foto de ese servicio. Puedes gestionar tu perfil y su visibilidad, o cerrar la sesión, desde la app o los ajustes de Google Play Juegos. Si no inicias sesión, el juego usa un nombre de jugador elegido de una lista y no envía nada.</p>
-<p>Política de privacidad de Unity: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">unity.com/legal/privacy-policy</a></p>
+<h2>4. Rankings, Google Play Juegos y duelos online</h2>
+<p><strong>Rankings de Unity (Moonlet).</strong> Al abrir el juego con conexión se crea automáticamente un jugador anónimo en Unity Gaming Services (sin email ni contraseña). Si llegas a una puntuación, se envía al ranking junto con tu nombre de jugador y el nivel alcanzado. Puedes cambiar tu nombre en cualquier momento desde el juego. Por favor, no uses tu nombre real ni datos personales como nombre de jugador.</p>
+<p><strong>Google Play Juegos.</strong> En los juegos compatibles (como Friki Trivia), el inicio de sesión lo gestiona Google con tu cuenta de Google Play Juegos. Si has iniciado sesión, tus mejores puntuaciones se publican en los marcadores de Google Play Juegos con tu nombre y tu foto de ese servicio. Puedes gestionar tu perfil y su visibilidad, o cerrar la sesión, desde la app o los ajustes de Google Play Juegos. Si no inicias sesión, el juego usa un nombre de jugador elegido de una lista y no publica nada a tu nombre.</p>
+<p><strong>Duelos de Friki Trivia / Geek Trivia.</strong> Cuando inicias sesión, tu perfil online es <strong>visible para otros jugadores</strong>: pueden ver tu nombre, tu foto de Google Play Juegos (si la tienes), tu nivel, tus adornos y tus trofeos, retarte a un duelo y añadirte a su lista de amigos sin que tengas que aceptarlo. Tu rival ve también el resultado del duelo. Si buscas a tus amigos de Google Play Juegos, y solo si das permiso a Google, el juego envía sus identificadores al servidor para saber cuáles juegan; esa lista no se guarda. No hay chat ni mensajes entre jugadores.</p>
+<p>Sin iniciar sesión también puedes jugar duelos: en ese caso son contra rivales controlados por el juego y no se crea ningún perfil.</p>
+<p>Política de privacidad de Unity: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">unity.com/legal/game-player-and-app-user-privacy-policy</a></p>
 
 <h2>5. Base legal</h2>
 <ul>
   <li><strong>Consentimiento</strong>, para los anuncios personalizados.</li>
   <li><strong>Interés legítimo</strong>, para ofrecer los rankings, mostrar anuncios no personalizados, medirlos y prevenir el fraude, que es lo que permite que el juego sea gratuito.</li>
-  <li><strong>Ejecución de un contrato</strong>, para las compras dentro de los juegos.</li>
+  <li><strong>Ejecución de un contrato</strong>, para las compras dentro de los juegos y para los duelos online que nos pides al iniciar sesión.</li>
 </ul>
 
 <h2>6. Conservación</h2>
-<p>Los datos guardados en el móvil se borran al desinstalar el juego. Los datos de los rankings se conservan mientras el juego esté disponible o hasta que pidas que se borren. Los datos de anuncios y compras se conservan según las políticas de Google.</p>
+<p>Los datos guardados en el móvil se borran al desinstalar el juego. Los datos de los rankings se conservan mientras el juego esté disponible o hasta que pidas que se borren. En Friki Trivia / Geek Trivia, el perfil online se conserva hasta que lo borres y los duelos terminados se eliminan automáticamente a partir de los 14 días. Los datos de anuncios y compras se conservan según las políticas de Google y de Unity.</p>
 
 <h2>7. Transferencias internacionales</h2>
-<p>Unity y Google pueden tratar datos en servidores fuera de tu país, incluido Estados Unidos, con las garantías que exige la ley (como las cláusulas contractuales tipo de la Comisión Europea o el Marco de Privacidad de Datos UE-EE. UU.).</p>
+<p>El servidor de duelos de Friki Trivia / Geek Trivia funciona en Google Cloud, en la región de Bélgica (Unión Europea). Unity y Google pueden tratar datos en servidores fuera de tu país, incluido Estados Unidos, con las garantías que exige la ley (como las cláusulas contractuales tipo de la Comisión Europea o el Marco de Privacidad de Datos UE-EE. UU.).</p>
 
 <h2>8. Tus derechos y cómo borrar tus datos</h2>
-<p>Puedes pedir acceso, rectificación o <strong>borrado</strong> de tus datos, oponerte a su uso o limitarlo, y retirar tu consentimiento en cualquier momento. Para borrar tus datos de los rankings, escríbenos a <a href="mailto:thirdtabletstudio@gmail.com">thirdtabletstudio@gmail.com</a> indicando el juego y tu nombre de jugador; responderemos en un plazo máximo de 30 días. Para borrar los datos del móvil, basta con desinstalar el juego. Si no estás conforme con nuestra respuesta, puedes reclamar ante la autoridad de protección de datos de tu país (en España, la <a href="https://www.aepd.es" target="_blank" rel="noopener">Agencia Española de Protección de Datos</a>).</p>
+<p>Puedes pedir acceso, rectificación o <strong>borrado</strong> de tus datos, oponerte a su uso o limitarlo, y retirar tu consentimiento en cualquier momento. </p>
+<p><strong>Friki Trivia / Geek Trivia:</strong> puedes borrar tu perfil online, tus duelos y tus amigos al momento desde <strong>Ajustes → Borrar cuenta online</strong>, o pedirlo sin el juego en <a href="delete.html?lang=es">esta página</a>.</p>
+<p><strong>Rankings y demás datos:</strong> escríbenos a <a href="mailto:thirdtabletstudio@gmail.com">thirdtabletstudio@gmail.com</a> indicando el juego y tu nombre de jugador; responderemos en un plazo máximo de 30 días. Para borrar los datos del móvil, basta con desinstalar el juego. Si no estás conforme con nuestra respuesta, puedes reclamar ante la autoridad de protección de datos de tu país (en España, la <a href="https://www.aepd.es" target="_blank" rel="noopener">Agencia Española de Protección de Datos</a>).</p>
 
 <h2>9. Menores</h2>
 <p>Nuestros juegos son aptos para todos los públicos, pero no están dirigidos específicamente a niños menores de 13 años y no recopilamos a sabiendas datos personales de niños. Si eres padre, madre o tutor y crees que un menor nos ha facilitado datos personales (por ejemplo, su nombre real como nombre de jugador), escríbenos y los borraremos.</p>
@@ -110,17 +118,18 @@
 <!-- ============================================================ ENGLISH -->
 <section data-lang="en" lang="en">
 <h1>Privacy Policy</h1>
-<div class="date">Last updated: December 19, 2026</div>
+<div class="date">Last updated: December 22, 2026</div>
 
-<p>This policy explains what data is used when you play the mobile games by <strong>Third Tablet Studio</strong> (<em>Moonlet: Space Jump</em>, <em>ELEVATOR!</em>, <em>Don't Go Back</em> and <em>Friki Trivia</em>, hereinafter “the games”), what it is used for and what choices you have. Our games don't ask you to create an account, and never ask for your email or real name.</p>
+<p>This policy explains what data is used when you play the mobile games by <strong>Third Tablet Studio</strong> (<em>Moonlet: Space Jump</em>, <em>ELEVATOR!</em>, <em>Don't Go Back</em> and <em>Friki Trivia / Geek Trivia</em>, hereinafter “the games”), what it is used for and what choices you have. Our games never ask for your email or real name, and you can play without creating an account.</p>
 
 <div class="card">
 <strong>In short</strong>
 <ul>
-  <li>Your progress and settings are stored <strong>only on your phone</strong>.</li>
+  <li>Your progress and settings are stored <strong>on your phone</strong>.</li>
   <li>In games with <strong>online rankings</strong> (such as Moonlet), they use an anonymous identifier, the player name you choose and your scores.</li>
   <li>The games show <strong>Google AdMob ads</strong>. The first time you open a game (in the European Union, the United Kingdom and other regions where it's required) you're asked whether you accept personalized ads, and you can change your choice at any time.</li>
   <li>In games that support <strong>Google Play Games</strong> (such as Friki Trivia), if you sign in, the game can show your Google Play Games name and picture and send your scores to its leaderboards. This is optional.</li>
+  <li>In <strong>Friki Trivia / Geek Trivia</strong>, signing in also creates an <strong>online profile</strong> on our server for duels against other players. You can delete it at any time from the game settings.</li>
   <li>In-game purchases (such as “No ads” or coin and gem packs) are handled by <strong>Google Play</strong>: we never see your payment details.</li>
   <li>We don't sell your data.</li>
 </ul>
@@ -132,11 +141,13 @@
 <h2>2. What data is used and why</h2>
 <table>
   <tr><th>Data</th><th>Purpose</th><th>Processed by</th></tr>
-  <tr><td>Progress, best scores, statistics and settings (sound, language…)</td><td>So the game remembers your progress and preferences. Stored only on your device.</td><td>No one else: it never leaves your phone.</td></tr>
+  <tr><td>Progress, best scores, statistics and settings (sound, language…)</td><td>So the game remembers your progress and preferences. Stored on your device.</td><td>No one else: it stays on your phone, except for what is listed below for rankings and duels.</td></tr>
   <tr><td>Anonymous player ID, player name (chosen by you or randomly generated), scores and level reached</td><td>Online rankings for each world (only in games that have them, such as Moonlet; ELEVATOR! and Don't Go Back have no online rankings). Your name and score are visible to other players.</td><td>Unity Gaming Services (Unity Technologies), on our behalf.</td></tr>
   <tr><td>Device advertising ID, IP address, technical information about the device and ad interactions</td><td>Showing ads, measuring their performance and preventing fraud. With your consent, also personalized ads.</td><td>Google AdMob (Google).</td></tr>
   <tr><td>Your Google Play Games profile (player ID, name and picture) and your scores</td><td>Only if you sign in to Google Play Games (supported games, such as Friki Trivia): showing your name and picture in your in-game profile and posting your best scores to the leaderboards, which other players can see.</td><td>Google Play Games (Google).</td></tr>
-  <tr><td>In-game purchase data (“No ads”, coin or gem packs…)</td><td>Processing the purchase, delivering it and restoring it.</td><td>Google Play. We only receive confirmation that the purchase exists.</td></tr>
+  <tr><td><strong>Friki Trivia / Geek Trivia:</strong> online profile (Google Play Games player ID, name, web address of your picture, level, cosmetics, trophies, friend code, language and last connection), your duels (questions, answers, times and result) and your in-game friends list</td><td>Only if you sign in to Google Play Games: playing duels against other players, working out leagues and results, and preventing cheating.</td><td>Our server, hosted on Firebase and Google Cloud (Google), on our behalf.</td></tr>
+  <tr><td><strong>Friki Trivia / Geek Trivia:</strong> installation ID and notification token, with basic technical data about the device (model and Android version)</td><td>Sending you notifications about your duels (challenges and results). You can turn them off.</td><td>Firebase Cloud Messaging (Google), on our behalf.</td></tr>
+  <tr><td>In-game purchase data (“No ads”, coin or gem packs…)</td><td>Processing the purchase, delivering it and restoring it.</td><td>Google Play, which charges you and confirms the purchase to us. In games that use Unity's purchasing system (such as Friki Trivia), Unity Technologies also receives transaction data (product, price and identifier), installation identifiers, technical data about the device and the approximate country. No one sends us your payment details.</td></tr>
 </table>
 <p class="muted">The games don't access your precise location, contacts, photos, microphone or camera.</p>
 
@@ -145,26 +156,30 @@
 <p>You can change your choice at any time from <strong>Settings → Privacy</strong> (or <strong>Ad privacy</strong>, depending on the game). You can also reset or delete your advertising ID in your phone's Google settings.</p>
 <p>More about how Google uses data: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a>.</p>
 
-<h2>4. Online rankings and Google Play Games</h2>
-<p>This section only applies to games with online rankings, such as Moonlet. When you open a game while online, an anonymous player is automatically created in Unity Gaming Services (no email or password). When you score, the score is sent to the ranking together with your player name and the level reached. You can change your name at any time in the game. Please don't use your real name or personal details as your player name.</p>
-<p>In games that support <strong>Google Play Games</strong> (such as Friki Trivia), sign-in is handled by Google with your Google Play Games account. If you are signed in, your best scores are posted to the Google Play Games leaderboards with your name and picture from that service. You can manage your profile and its visibility, or sign out, from the Google Play Games app or settings. If you don't sign in, the game uses a player name chosen from a list and sends nothing.</p>
-<p>Unity's privacy policy: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">unity.com/legal/privacy-policy</a></p>
+<h2>4. Rankings, Google Play Games and online duels</h2>
+<p><strong>Unity rankings (Moonlet).</strong> When you open the game while online, an anonymous player is automatically created in Unity Gaming Services (no email or password). When you score, the score is sent to the ranking together with your player name and the level reached. You can change your name at any time in the game. Please don't use your real name or personal details as your player name.</p>
+<p><strong>Google Play Games.</strong> In supported games (such as Friki Trivia), sign-in is handled by Google with your Google Play Games account. If you are signed in, your best scores are posted to the Google Play Games leaderboards with your name and picture from that service. You can manage your profile and its visibility, or sign out, from the Google Play Games app or settings. If you don't sign in, the game uses a player name chosen from a list and posts nothing on your behalf.</p>
+<p><strong>Friki Trivia / Geek Trivia duels.</strong> When you sign in, your online profile is <strong>visible to other players</strong>: they can see your name, your Google Play Games picture (if you have one), your level, cosmetics and trophies, challenge you to a duel, and add you to their friends list without you having to accept. Your opponent also sees the result of the duel. If you look for your Google Play Games friends, and only if you give Google permission, the game sends their identifiers to the server to find out which of them play; that list is not stored. There is no chat or messaging between players.</p>
+<p>You can also play duels without signing in: those are against opponents controlled by the game, and no profile is created.</p>
+<p>Unity's privacy policy: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">unity.com/legal/game-player-and-app-user-privacy-policy</a></p>
 
 <h2>5. Legal basis</h2>
 <ul>
   <li><strong>Consent</strong>, for personalized ads.</li>
   <li><strong>Legitimate interest</strong>, for providing the rankings, showing non-personalized ads, measuring them and preventing fraud, which is what keeps the games free.</li>
-  <li><strong>Performance of a contract</strong>, for in-game purchases.</li>
+  <li><strong>Performance of a contract</strong>, for in-game purchases and for the online duels you request by signing in.</li>
 </ul>
 
 <h2>6. Retention</h2>
-<p>Data stored on your phone is deleted when you uninstall the game. Ranking data is kept while the game is available or until you ask us to delete it. Ad and purchase data is kept according to Google's policies.</p>
+<p>Data stored on your phone is deleted when you uninstall the game. Ranking data is kept while the game is available or until you ask us to delete it. In Friki Trivia / Geek Trivia, your online profile is kept until you delete it, and finished duels are removed automatically once they are 14 days old. Ad and purchase data is kept according to Google's and Unity's policies.</p>
 
 <h2>7. International transfers</h2>
-<p>Unity and Google may process data on servers outside your country, including the United States, with the safeguards required by law (such as the European Commission's Standard Contractual Clauses or the EU-U.S. Data Privacy Framework).</p>
+<p>The Friki Trivia / Geek Trivia duel server runs on Google Cloud, in the Belgium region (European Union). Unity and Google may process data on servers outside your country, including the United States, with the safeguards required by law (such as the European Commission's Standard Contractual Clauses or the EU-U.S. Data Privacy Framework).</p>
 
 <h2>8. Your rights and how to delete your data</h2>
-<p>You can request access to, correction or <strong>deletion</strong> of your data, object to or restrict its use, and withdraw your consent at any time. To delete your ranking data, email us at <a href="mailto:thirdtabletstudio@gmail.com">thirdtabletstudio@gmail.com</a> with the game and your player name; we'll reply within 30 days. To delete the data on your phone, simply uninstall the game. If you're not satisfied with our answer, you can complain to the data protection authority in your country.</p>
+<p>You can request access to, correction or <strong>deletion</strong> of your data, object to or restrict its use, and withdraw your consent at any time. </p>
+<p><strong>Friki Trivia / Geek Trivia:</strong> you can delete your online profile, duels and friends instantly from <strong>Settings → Delete online account</strong>, or request it without the game on <a href="delete.html?lang=en">this page</a>.</p>
+<p><strong>Rankings and other data:</strong> email us at <a href="mailto:thirdtabletstudio@gmail.com">thirdtabletstudio@gmail.com</a> with the game and your player name; we'll reply within 30 days. To delete the data on your phone, simply uninstall the game. If you're not satisfied with our answer, you can complain to the data protection authority in your country.</p>
 
 <h2>9. Children</h2>
 <p>Our games are suitable for all ages, but they are not specifically directed at children under 13 and we don't knowingly collect personal data from children. If you are a parent or guardian and believe a child has given us personal data (for example, their real name as a player name), contact us and we'll delete it.</p>
